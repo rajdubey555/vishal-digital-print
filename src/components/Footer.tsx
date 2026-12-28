@@ -2,8 +2,7 @@
 
 import React from "react";
 import { ArrowUp, Phone, Mail, MapPin, Clock } from "lucide-react";
-import { WhatsAppIcon } from "./WhatsAppIcon";
-import { SITE_CONFIG, getWhatsAppUrl } from "@/data/site-data";
+import { SITE_CONFIG } from "@/data/site-data";
 import { BrandLogoMark } from "./PrintMarks";
 
 export function Footer() {
@@ -148,18 +147,6 @@ export function Footer() {
                 <span>{SITE_CONFIG.hours}</span>
               </li>
             </ul>
-
-            <a
-              href={getWhatsAppUrl(
-                "Hello Vishal Digital Print, I would like to inquire about printing."
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-2 inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white px-5 py-2.5 text-[13.5px] font-semibold transition-colors"
-            >
-              <WhatsAppIcon className="w-[18px] h-[18px]" />
-              <span>Chat on WhatsApp</span>
-            </a>
           </div>
         </div>
 

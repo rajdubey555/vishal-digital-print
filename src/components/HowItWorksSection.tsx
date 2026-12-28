@@ -138,11 +138,15 @@ export function HowItWorksSection() {
           </div>
         </div>
 
-        {/* Mobile / Tablet: Clean Vertical Path */}
-        <div className="lg:hidden relative pl-14 space-y-10 max-w-md mx-auto">
+        {/* Mobile / Tablet: Balanced Centered Vertical Path */}
+        <div className="lg:hidden relative w-fit mx-auto space-y-9 py-1">
           <span
             aria-hidden="true"
-            className="absolute left-[23px] top-6 bottom-6 w-[2px] bg-gradient-to-b from-cmyk-c via-cmyk-m via-cmyk-y to-[#4ADE80] opacity-70"
+            className="absolute left-[27px] top-7 bottom-7 w-[2px]"
+            style={{
+              background:
+                "linear-gradient(180deg, #00AEEF 0%, #EC008C 35%, #FACC15 70%, #4ADE80 100%)",
+            }}
           />
 
           {STEPS.map((s, idx) => {
@@ -150,29 +154,35 @@ export function HowItWorksSection() {
             return (
               <motion.div
                 key={s.num}
-                initial={{ opacity: 0, x: -12 }}
-                whileInView={{ opacity: 1, x: 0 }}
+                initial={{ opacity: 0, y: 14 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: "some" }}
                 transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className="relative flex items-center gap-4"
+                className="relative flex items-center gap-5"
               >
                 <div
-                  className="absolute -left-14 w-12 h-12 rounded-full bg-navy-900 flex items-center justify-center border-2"
+                  className="relative z-10 w-14 h-14 rounded-full bg-navy-900 flex items-center justify-center border-2 shrink-0 shadow-[0_0_24px_rgba(0,0,0,0.4)]"
                   style={{ borderColor: s.accent }}
                 >
-                  <Icon className="w-5 h-5" style={{ color: s.accent }} />
-                </div>
-                <div>
-                  <span
-                    className="font-mono-tech text-[10px] font-bold tracking-widest"
+                  <Icon
+                    className="w-5 h-5"
                     style={{ color: s.accent }}
+                    strokeWidth={1.9}
+                  />
+                  <span
+                    className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full font-mono-tech text-[9.5px] font-bold flex items-center justify-center text-navy-950"
+                    style={{ backgroundColor: s.accent }}
                   >
                     {s.num}
                   </span>
-                  <h3 className="font-display text-lg font-bold text-white leading-snug">
+                </div>
+                <div className="min-w-[165px]">
+                  <h3 className="font-display text-[19px] font-bold text-white leading-snug">
                     {s.title}
                   </h3>
-                  <span className="text-[13.5px] text-white/60">{s.sub}</span>
+                  <span className="block text-[13.5px] text-white/65 mt-0.5">
+                    {s.sub}
+                  </span>
                 </div>
               </motion.div>
             );

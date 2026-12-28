@@ -67,24 +67,24 @@ export function ContactSection() {
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-3 pt-2">
+            <div className="flex flex-col sm:flex-row gap-3 pt-2">
               <a
                 href={waHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-[#16a34a] hover:bg-[#15803d] text-white px-6 py-3.5 text-[14.5px] font-semibold transition-colors"
+                className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-[#16a34a] hover:bg-[#15803d] text-white px-6 py-3.5 text-[14.5px] font-semibold whitespace-nowrap transition-colors"
               >
-                <WhatsAppIcon className="w-[18px] h-[18px]" />
+                <WhatsAppIcon className="w-[18px] h-[18px] shrink-0" />
                 <span>WhatsApp Now</span>
               </a>
               <a
                 href={SITE_CONFIG.mapDirectionsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-1.5 rounded-full border border-paper-rule hover:border-navy-900 px-5 py-3.5 text-[14px] font-semibold text-navy-900 transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 rounded-full border border-paper-rule hover:border-navy-900 px-6 py-3.5 text-[14px] font-semibold text-navy-900 whitespace-nowrap transition-colors"
               >
                 <span>Directions</span>
-                <ExternalLink className="w-3.5 h-3.5" />
+                <ExternalLink className="w-3.5 h-3.5 shrink-0" />
               </a>
             </div>
           </PaperReveal>

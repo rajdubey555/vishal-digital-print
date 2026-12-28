@@ -3,8 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
-import { PAPER_SIZES, type PaperSizeSpec, getWhatsAppUrl } from "@/data/site-data";
-import { WhatsAppIcon } from "./WhatsAppIcon";
+import { PAPER_SIZES, type PaperSizeSpec } from "@/data/site-data";
 
 const USES: Record<PaperSizeSpec["id"], string> = {
   A0: "Master site plans & municipal approvals",
@@ -38,12 +37,6 @@ export function PaperSizeComparison() {
   const active = PAPER_SIZES.find((s) => s.id === selectedId) ?? PAPER_SIZES[1];
   const sheetWidthPct = SCALE_PCT[active.id];
   const isColour = mode === "colour";
-
-  const waHref = getWhatsAppUrl(
-    `Hello Vishal Digital Print, I need ${active.id} (${active.widthMm} × ${active.heightMm} mm) ${
-      isColour ? "Colour" : "B&W"
-    } plan prints.`
-  );
 
   return (
     <div
@@ -117,7 +110,7 @@ export function PaperSizeComparison() {
         </div>
 
         {/* RIGHT: Clean Interactive Studio Controls */}
-        <div className="lg:col-span-5 p-6 sm:p-9 lg:p-10 flex flex-col justify-between gap-8 border-t lg:border-t-0 lg:border-l border-white/10 bg-navy-950">
+        <div className="lg:col-span-5 p-6 sm:p-9 lg:p-10 flex flex-col justify-center gap-8 border-t lg:border-t-0 lg:border-l border-white/10 bg-navy-950">
           <div className="space-y-7">
             {/* Animated Size Title */}
             <AnimatePresence mode="wait">
@@ -230,19 +223,6 @@ export function PaperSizeComparison() {
               </div>
             </div>
           </div>
-
-          {/* Crisp Order CTA */}
-          <a
-            href={waHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white py-4 px-6 text-[15px] font-semibold transition-colors shadow-lg"
-          >
-            <WhatsAppIcon className="w-5 h-5" />
-            <span>
-              Order {active.id} {isColour ? "Colour" : "B&W"} Print
-            </span>
-          </a>
         </div>
       </div>
     </div>
