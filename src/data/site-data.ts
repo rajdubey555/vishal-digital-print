@@ -5,21 +5,21 @@
 
 export const SITE_CONFIG = {
   brandName: "Vishal Digital Print",
-  tagline: "Architectural Plan Printing & Digital Press",
-  phoneDisplay: "+91 98765 43210",
-  phoneHref: "tel:+919876543210",
-  whatsappNumber: "919876543210", // Country code + number without + or spaces
-  email: "orders@vishaldigitalprint.in",
-  emailHref: "mailto:orders@vishaldigitalprint.in",
-  addressLine1: "Shop No. 12, Ground Floor, Architect Plaza",
-  addressLine2: "Near Civil Lines Circle, Station Road",
-  cityStatePin: "India — 302001",
+  tagline: "Xerox & Plan Xerox",
+  phoneDisplay: "+91 99040 03220",
+  phoneHref: "tel:+919904003220",
+  whatsappNumber: "919904003220", // Country code + number without + or spaces
+  email: "vxerox55@gmail.com",
+  emailHref: "mailto:vxerox55@gmail.com",
+  addressLine1: "FF-9, Malabar County-2, Nr. Million Park",
+  addressLine2: "Behind Nirma University, Nr. Vaishnodevi Circle",
+  cityStatePin: "Ahmedabad, Gujarat",
   hours: "Mon – Sat: 9:00 AM – 8:30 PM",
   hoursSunday: "Sunday: Closed (Urgent bulk jobs by appointment)",
   mapEmbedUrl:
-    "https://maps.google.com/maps?q=Civil+Lines+Station+Road+Jaipur+India&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    "https://maps.google.com/maps?q=Malabar+County+2+Near+Nirma+University+Vaishnodevi+Circle+Ahmedabad&t=&z=15&ie=UTF8&iwloc=&output=embed",
   mapDirectionsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Civil+Lines+Station+Road+Jaipur+India",
+    "https://www.google.com/maps/search/?api=1&query=Malabar+County+2+Near+Nirma+University+Vaishnodevi+Circle+Ahmedabad",
 };
 
 export function getWhatsAppUrl(message: string): string {
@@ -386,7 +386,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "Large-Format Plotter Run",
     caption: "Residential house floor plan exiting our calibrated wide-format architectural plotter.",
     spec: "A0 · 90 GSM Bond · Pigment Black",
-    image: "/images/hero-plotter.jpg",
+    image: "/images/hero-plotter.webp",
     featured: true,
   },
   {
@@ -395,7 +395,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "Rolled & Flat Blueprint Sets",
     caption: "Matched duplicate submission sets neatly rolled alongside flat master drafting sheets.",
     spec: "A0 & A1 · Municipal Submission Set",
-    image: "/images/plan-rolled-blueprints.jpg",
+    image: "/images/plan-rolled-blueprints.webp",
   },
   {
     id: "gal-3",
@@ -403,7 +403,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "CAD Line Weight & CMYK Proof",
     caption: "Close-up verification of cross-hatching, dimension ticks, and registration strip calibration.",
     spec: "2400 dpi · Colour Coded CAD",
-    image: "/images/plan-cad-detail.jpg",
+    image: "/images/plan-cad-detail.webp",
   },
   {
     id: "gal-4",
@@ -411,7 +411,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "House Elevation & Site Layouts",
     caption: "Multi-sheet residential elevations and structural cross-sections prepared for site review.",
     spec: "A1 Series · Matte Drafting Stock",
-    image: "/images/gallery-house-elevation.jpg",
+    image: "/images/gallery-house-elevation.webp",
   },
   {
     id: "gal-5",
@@ -419,7 +419,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "Digital Colour Laser Press",
     caption: "High-speed commercial press output for crisp architectural presentations and reports.",
     spec: "A3 / A4 · Coated Matte 170 GSM",
-    image: "/images/service-digital-press.jpg",
+    image: "/images/service-digital-press.webp",
   },
   {
     id: "gal-6",
@@ -427,7 +427,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "Wide-Format Eco Vinyl Print",
     caption: "Rich outdoor-grade vinyl graphics and exhibition banners printed with low-odour eco inks.",
     spec: "Eco-Solvent · Weather Resistant",
-    image: "/images/service-eco-printing.jpg",
+    image: "/images/service-eco-printing.webp",
   },
   {
     id: "gal-7",
@@ -435,7 +435,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "Roll-Up Standee & Backlit Signage",
     caption: "Clean aluminum retractable display and crisp backlit graphics for studio lobbies and expos.",
     spec: "6×3 ft Matte · Backlit Film",
-    image: "/images/gallery-standee-signage.jpg",
+    image: "/images/gallery-standee-signage.webp",
   },
   {
     id: "gal-8",
@@ -443,6 +443,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: "Hardcover Thesis & Spiral Finishing",
     caption: "Navy foil-stamped bound thesis books, wire-O architectural booklets, and custom stamp kits.",
     spec: "Hardcover · Spiral · Ammonia Tube",
-    image: "/images/gallery-thesis-binding.jpg",
+    image: "/images/gallery-thesis-binding.webp",
   },
 ];

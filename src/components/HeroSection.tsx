@@ -25,7 +25,7 @@ export function HeroSection() {
     >
       {/* Full-bleed Background Photograph */}
       <Image
-        src="/images/hero-plotter.jpg"
+        src="/images/hero-plotter.webp"
         alt="Large-format plotter printer printing an architectural floor plan at Vishal Digital Print"
         fill
         priority

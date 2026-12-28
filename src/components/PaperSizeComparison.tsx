@@ -87,8 +87,8 @@ export function PaperSizeComparison() {
               <Image
                 src={
                   isColour
-                    ? "/images/plan-cad-detail.jpg"
-                    : "/images/gallery-house-elevation.jpg"
+                    ? "/images/plan-cad-detail.webp"
+                    : "/images/gallery-house-elevation.webp"
                 }
                 alt={`Preview of ${active.id} ${isColour ? "colour CAD" : "black and white"} architectural plan`}
                 fill

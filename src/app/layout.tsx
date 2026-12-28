@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     siteName: SITE_CONFIG.brandName,
     images: [
       {
-        url: "/images/hero-plotter.jpg",
+        url: "/images/hero-plotter.webp",
         width: 1200,
         height: 675,
         alt: "Vishal Digital Print large-format architectural plotter printing a house floor plan",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     title: "Vishal Digital Print — Your Plans. Printed to Perfection.",
     description:
       "Precision architectural plan printing, digital press, binding & eco-solvent signage.",
-    images: ["/images/hero-plotter.jpg"],
+    images: ["/images/hero-plotter.webp"],
   },
   robots: {
     index: true,
@@ -77,10 +77,12 @@ const jsonLd = {
   url: SITE_URL,
   telephone: SITE_CONFIG.phoneDisplay,
   email: SITE_CONFIG.email,
-  image: `${SITE_URL}/images/hero-plotter.jpg`,
+  image: `${SITE_URL}/images/hero-plotter.webp`,
   address: {
     "@type": "PostalAddress",
     streetAddress: `${SITE_CONFIG.addressLine1}, ${SITE_CONFIG.addressLine2}`,
+    addressLocality: "Ahmedabad",
+    addressRegion: "Gujarat",
     addressCountry: "IN",
   },
   openingHours: "Mo-Sa 09:00-20:30",

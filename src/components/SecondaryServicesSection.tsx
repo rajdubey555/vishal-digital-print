@@ -76,8 +76,8 @@ export function SecondaryServicesSection() {
                 <Image
                   src={
                     isDigital
-                      ? "/images/service-digital-press.jpg"
-                      : "/images/service-eco-printing.jpg"
+                      ? "/images/service-digital-press.webp"
+                      : "/images/service-eco-printing.webp"
                   }
                   alt={
                     isDigital
