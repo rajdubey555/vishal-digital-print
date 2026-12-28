@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Fonts */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Clean Navy + CMYK Accent Palette */
+  --color-navy-950: #061224;
+  --color-navy-900: #0b192c;
+  --color-navy-800: #152b48;
+  --color-navy-700: #1f3c63;
+  --color-slate-ink: #334155;
+  --color-slate-muted: #64748b;
+
+  --color-paper: #ffffff;
+  --color-paper-soft: #f6f8fb;
+  --color-paper-rule: #e2e8f0;
+
+  --color-cmyk-c: #00aeef;
+  --color-cmyk-c-deep: #0284c7;
+  --color-cmyk-m: #ec008c;
+  --color-cmyk-y: #facc15;
+  --color-cmyk-k: #0b192c;
+
+  --color-blueprint: #0b4f9c;
+  --color-whatsapp: #16a34a;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-paper);
+  color: var(--color-navy-900);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-paper);
+  color: var(--color-navy-900);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background-color: rgba(0, 174, 239, 0.2);
+  color: var(--color-navy-950);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
